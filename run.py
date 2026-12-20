@@ -23,11 +23,11 @@ def build_parser() -> argparse.ArgumentParser:
         formatter_class=argparse.RawTextHelpFormatter,
     )
     p.add_argument("--regenerate", action="store_true",
-                   help="重新生成数据并清洗（默认复用 V1.0 的 clean_data.csv）")
+                   help="重新生成数据并清洗（默认复用项目自带的 data/clean_data.csv）")
     p.add_argument("--seed", type=int, default=42,
                    help="重新生成数据时的随机种子（默认 42，保证可复现）")
-    p.add_argument("--out", default=None, help="输出目录（默认 python_project_3/output）")
-    p.add_argument("--no-charts", action="store_true", help="不输出 8 张单图")
+    p.add_argument("--out", default=None, help="输出目录（默认 output/）")
+    p.add_argument("--no-charts", action="store_true", help="不输出 10 张单图")
     p.add_argument("--no-dashboard", action="store_true", help="不输出数据看板")
     p.add_argument("--quiet", action="store_true", help="只输出错误，不打印进度")
     return p
