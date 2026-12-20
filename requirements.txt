@@ -1,0 +1,8 @@
+# 命令行版（run.py）需要
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+
+# 网页版（app.py）另外需要
+fastapi>=0.115
+uvicorn[standard]>=0.30

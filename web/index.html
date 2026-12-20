@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电商用户行为分析与画像平台</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <h1>电商用户行为分析与画像平台</h1>
+    <p class="sub" id="meta">正在加载数据……</p>
+  </div>
+  <div class="actions">
+    <button id="refresh" class="btn">重新计算</button>
+  </div>
+</header>
+
+<main>
+
+  <section class="kpi-row" id="kpi-row"></section>
+
+  <section class="grid">
+    <article class="card span-2">
+      <h2>每日活跃用户数（DAU）</h2>
+      <div class="chart tall" id="c-dau"></div>
+    </article>
+
+    <article class="card">
+      <h2>行为类型构成</h2>
+      <div class="chart" id="c-action"></div>
+    </article>
+
+    <article class="card">
+      <h2>各时段在线人数占比</h2>
+      <div class="chart" id="c-slot"></div>
+    </article>
+
+    <article class="card">
+      <h2>RFM 用户价值分层</h2>
+      <div class="chart" id="c-rfm"></div>
+    </article>
+
+    <article class="card">
+      <h2>品类消费金额</h2>
+      <div class="chart" id="c-cat"></div>
+    </article>
+
+    <article class="card">
+      <h2>各地区消费金额</h2>
+      <div class="chart tall" id="c-region"></div>
+    </article>
+
+    <article class="card">
+      <h2>购买次数分布</h2>
+      <div class="chart" id="c-freq"></div>
+    </article>
+
+    <article class="card">
+      <h2>男女消费对比</h2>
+      <div class="chart" id="c-gender"></div>
+    </article>
+  </section>
+
+  <section class="card">
+    <h2>关键结论</h2>
+    <ol class="conclusions" id="conclusions"></ol>
+  </section>
+
+  <section class="card">
+    <h2>导出的图表（静态 PNG）</h2>
+    <p class="hint">这些是 <code>output/charts/</code> 下由 matplotlib 生成的图，和上面的交互图是同一份数据。</p>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section class="card">
+    <h2>文字报告</h2>
+    <details>
+      <summary>展开 / 收起 report.txt</summary>
+      <pre class="report" id="report">加载中……</pre>
+    </details>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>数据来源：<code>data/clean_data.csv</code></span>
+  <span id="foot-meta"></span>
+</footer>
+
+<script src="/static/echarts.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
